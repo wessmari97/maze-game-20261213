@@ -1,5 +1,9 @@
 # The Lantern Cartographer
 
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/wessmari97/maze-game-20261213/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/wessmari97/maze-game-20261213/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+
 ![genre: maze](https://img.shields.io/badge/genre-maze-14524c) ![players: 1](https://img.shields.io/badge/players-1-e8b34b) ![tech: canvas, no deps](https://img.shields.io/badge/tech-canvas%20%C2%B7%20no%20deps-123332) ![license: MIT](https://img.shields.io/badge/license-MIT-blue)
 
 **A maze drawn by lantern light.** You are the cartographer of a dark hedge
