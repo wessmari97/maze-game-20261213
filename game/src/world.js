@@ -22,6 +22,7 @@ export function newRun(seed) {
     keysHeld: 0,
     player: { x: start[0], y: start[1], px: start[0], py: start[1], facing: 1 },
     explored: new Set(),
+    trail: [[start[0], start[1]]], // walked cells, drawn as a golden ink line
     steps: 0,
     elapsed: 0,
     started: false,
@@ -89,6 +90,8 @@ export function stepPlayer(run, dx, dy) {
   }
   run.player.x = nx;
   run.player.y = ny;
+  run.trail.push([nx, ny]);
+  if (run.trail.length > 600) run.trail.splice(0, run.trail.length - 600);
   run.steps++;
   run.started = true;
   reveal(run);

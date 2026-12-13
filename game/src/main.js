@@ -138,6 +138,7 @@ function stageShot(name) {
       run.player.y = solution[i][1];
       run.player.px = run.player.x;
       run.player.py = run.player.y;
+      run.trail.push([run.player.x, run.player.y]);
       run.steps++;
       reveal(run);
     }
